@@ -14,7 +14,7 @@
 * **[[asd_memory|asd_memory_dir_tree]]**
 * **[[math_fun|math_fun_dir_tree]]**
 * **[[adhd|adhd_dir_tree]]**
-* **[[ASD Speech|asd_speech_dir_tree]]**
+* **[[asd_speech|asd_speech_dir_tree]]**
 
 ---
 
