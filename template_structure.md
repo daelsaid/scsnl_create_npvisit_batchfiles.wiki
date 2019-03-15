@@ -1,6 +1,7 @@
 ###Template Structure
 
-```
+
+
 ├── visit1  
 │   └── assessments
 │       ├── lab_experiments
