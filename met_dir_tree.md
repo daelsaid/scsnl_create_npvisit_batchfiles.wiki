@@ -1,6 +1,3 @@
-
-
-
 #### met specific visit directory structures
 
 ```

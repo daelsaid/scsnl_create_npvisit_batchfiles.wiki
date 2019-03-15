@@ -14,6 +14,8 @@ Projects are generally a variation of:
        └── standardized_experiments
 
 ```
+---
+
 
 Examples of projects that may differ:
 

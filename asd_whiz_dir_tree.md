@@ -1,6 +1,5 @@
 ###ASD WHIZ Template Structure
 
-
 ```
 asd_whiz/
 └── asd_whiz_np_template_folder

@@ -9,6 +9,8 @@
 			- Project Entered: met  
 				- The PID folder exists --> visit3 will be created, and the met specific visit 1 folder contents will be copied over  
 
+---
+
 ####File Naming:  
 
 - Projects can continue to use project specific naming conventions  
@@ -16,4 +18,21 @@
 - [\_template] **MUST** be at the end of the filename  
 	`example: MET_ATM_template.xlsx`  
 
---> Project specific template folders can hold as many visits as long as structure maintained  
+--> Project specific template folders can hold as many visits as long as it follows the lab structure
+
+---
+
+### Project Format
+
+- Projects must be entered exactly as they are listed below
+
+```
+asd_memory
+asd_whiz
+asd_speech
+math_fun
+met
+met_asd (listed, not set up yet)
+adhd
+asd_whiz
+```
