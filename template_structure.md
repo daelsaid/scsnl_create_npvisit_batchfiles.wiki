@@ -1,4 +1,4 @@
-###Template Structure
+### Template Structure  
 
 
 Not all projects administer all types of assessments (i.e lab experiments, strategy assessment)
