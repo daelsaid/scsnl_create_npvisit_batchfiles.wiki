@@ -1,29 +1,24 @@
 ## **Navigation**
 
 * **[[Home|Home]]**
-
----
-
-* **[[Overview|]]**
-    * **[[Template Structure|template_structure]]**
-    * **[[Requirements|requirements]]**
-
+* **[[Template Structure|template_structure]]**
+* **[[Requirements|requirements]]**
 
 ---
 ## **Project specific visit structures**
+**[[Example of Project folder structure|example_structure_of_template_folders]]
 * **[[MET|met_dir_tree]]**
-* **[[asd_whiz|]]**
-* **[[asd_memory|]]**
-* **[[math_fun|]]**
-* **[[adhd|]]**
+* **[[asd_whiz|asd_whiz_dir_tree]]**
+* **[[asd_memory|asd_memory_dir_tree]]**
+* **[[math_fun|math_fun_dir_tree]]**
+* **[[adhd|adhd_dir_tree]]**
+* **[[ASD Speech]|asd_speech_dir_tree]]**
 
 ---
 **Available Scripts**  
     * **[Creating PID visits][scsnl_create_npvisit_batchfiles]**  
     * **[Adding MET Tutoring visits][met_tutoring]**  
-    * **[][]**  
-    * **[][]**  
+
 
 [scsnl_create_npvisit_batchfiles]:https://github.com/daelsaid/scsnl_create_npvisit_batchfiles/blob/master/scsnl_pid_visits/CREATE_SCSNL_PID_FOLDER.bat  
 [met_tutoring]:https://github.com/daelsaid/scsnl_create_npvisit_batchfiles/blob/master/scsnl_pid_visits/ADD_MET_TUTORING_SCORING_TEMPLATES.bat  
-[Projects]:
