@@ -1,4 +1,4 @@
-##Requirements
+## Requirements  
 
 1. Folder structure needs to match the lab standard (see [template_structure](template_structure.md))  
 2. Visits can range from 1-as many as required as long as the required number of visits exist in the template folder  
@@ -11,7 +11,7 @@
 
 ---
 
-####File Naming:  
+#### File Naming:  
 
 1. Projects can continue to use project specific naming conventions  
 2. File extension can be of any type (.docx,.rtf, .csv,.xlsx)  
