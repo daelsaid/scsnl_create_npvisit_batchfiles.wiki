@@ -19,13 +19,15 @@ On the Assessment Computer Desktop:
 
 ##### Example usage of [Create SCSNL PID Visits][scsnl_create_npvisit_batchfiles] script:
 
-![mainscript_image](tempsnip.png)  
-
 ![Main_script](image.png)  
 
 ---
 
 ### Adding a MET participant's tutoring templates under [pid]/visit1
+
+On the Assessment Computer Desktop:   
+
+![tutoring_script](tempsni1p.png)
 
 1. Click on the the icon "ADD_MET_TUTORING_SCORING_TEMPLATES.bat" icon on desktop
 2. Enter in PID ####
@@ -35,10 +37,7 @@ On the Assessment Computer Desktop:
 
 ##### Example usage of [Adding MET Tutoring Folder][met_tutoring] script
 
-![tutoring_script](tempsni1p.png)
-
 ![Tutoring](tutoring1.png)
-
 
 
 [scsnl_create_npvisit_batchfiles]:https://github.com/daelsaid/scsnl_create_npvisit_batchfiles/blob/master/scsnl_pid_visits/CREATE_SCSNL_PID_FOLDER.bat  
