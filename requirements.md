@@ -1,19 +1,19 @@
 ##Requirements
 
-- Folder structure needs to match the lab standard (see [template_structure](template_structure.md)
-- Visits can range from 1-as many as required as long as the required number of visits exist in the template folder
-		- The relevant visit folder created in the participants PID will be based off of user input
-		- Example: New MET participant who needs the met visit 1 scoring templates, but participant has been a part of another study in the past which had 2 visits already
-			- PID entered: 9999
-			- Visit number entered: 3
-			- Project Entered: met
-				- The PID folder exists --> visit3 will be created, and the met specific visit 1 folder contents will be copied over
+- Folder structure needs to match the lab standard (see [template_structure](template_structure.md))  
+- Visits can range from 1-as many as required as long as the required number of visits exist in the template folder  
+		- The relevant visit folder created in the participants PID will be based off of user input  
+		- Example: New MET participant who needs the met visit 1 scoring templates, but participant has been a part of another study in the past which had 2 visits already  
+			- PID entered: 9999  
+			- Visit number entered: 3  
+			- Project Entered: met  
+				- The PID folder exists --> visit3 will be created, and the met specific visit 1 folder contents will be copied over  
 
 ####File Naming:  
 
-- Projects can continue to use project specific naming conventions
-- File extension can be of any type (.docx,.rtf, .csv,.xlsx)
-- [\_template] **MUST** be at the end of the filename
-	`example: MET_ATM_template.xlsx`
+- Projects can continue to use project specific naming conventions  
+- File extension can be of any type (.docx,.rtf, .csv,.xlsx)  
+- [\_template] **MUST** be at the end of the filename  
+	`example: MET_ATM_template.xlsx`  
 
---> Project specific template folders can hold as many visits as long as structure maintained
+--> Project specific template folders can hold as many visits as long as structure maintained  
