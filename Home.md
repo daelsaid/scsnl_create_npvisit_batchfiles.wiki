@@ -3,7 +3,7 @@ Welcome to the scsnl_create_npvisit_batchfiles wiki!
 
 **NP computer path**  
 
-windows cmd:`"A:\project_template_folders"`  
+windows cmd:`"%HOMEPATH%\project_template_folders"`  
 linux: `/mnt/a/project_template_folders`  
 
 **PATH to scored PID visits**  
