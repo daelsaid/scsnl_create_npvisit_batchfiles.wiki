@@ -3,12 +3,28 @@ Welcome to the scsnl_create_npvisit_batchfiles wiki!
 
 **NP computer path**  
 
-windows cmd:`"%HOMEPATH%\project_template_folders"`  
-linux: `/mnt/a/project_template_folders`  
+To Note: The specific drive used to access the the scripts will vary from user to user. The path used depends on:
+
+1. Which drive was selected during setup
+
+	Windows operating system example:
+	- Path 1:`"C:\Users\[sunet]\project_template_folders"`
+	- Path 2: `"Z:\Users\[sunet]\project_template_folders"`
+
+2. Where the script is being run from
+	-- Directly from the assessor computer (local)
+	-- Accessing the mounted volume on your personal computer (remote)
+		-- Script paths on the mounted drive are treated as though they are local
+			"[drive]:\Users\[sunet]\project_template_folders"
+
+Because of this, variable initialization of the `parent_dir` calls ``"%HOMEPATH%"`
+
+`%HOMEPATH%=/Users/[sunet]`
+
 
 **PATH to scored PID visits**  
 
-windows cmd: `"A:\"`  
+windows cmd: `"[selected_drive]:\"`  
 linux: `/mnt/a/`  
 
 ----
