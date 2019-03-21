@@ -1,11 +1,13 @@
-### NP2 Materials and Assessments
+### NP2 Materials and Assessments  
+
 
 *Lab Measures*
-Strategy Assessment (Timepoint 1 and 2)  
+- Strategy Assessment (Timepoint 1 and 2)  
 
 ---
 
-*Standardized Assessments + sub-tests and Neurocognitive Tests*
+*Standardized Assessments + sub-tests and Neurocognitive Tests*  
+
 WISC-V Integrated
 - Digits Forward
 - Digits Backward
