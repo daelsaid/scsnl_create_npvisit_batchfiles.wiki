@@ -13,7 +13,7 @@
 
 ---
 
-## **Project specific visit structures**
+### **Project specific visit structures**
 * **[[Overview of Each Project's folder structure|example_structure_of_project_template_folder]]**
 * **[[met|met_dir_tree]]**
 * **[[asd_whiz|asd_whiz_dir_tree]]**
@@ -24,7 +24,7 @@
 
 ---
 
-## **Project Specific Listing of administered NP assessments**
+### **Project Specific Listing of administered NP assessments**
 * **[[MET: Visit Breakdown|met_visit_breakdown_and_assessments]]**
 
 
