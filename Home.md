@@ -1,5 +1,6 @@
 Welcome to the scsnl_create_npvisit_batchfiles wiki!
 
+This wiki is tailored to 2 specific audiences. If you are an Assessor, feel free to navigate directly to the [instructions for Assessors Page][usage_ras.md]
 
 **NP computer path**  
 
@@ -40,3 +41,5 @@ Current Lab Standard for any participant visit with behavioral/neuropsychologica
 │   │       │   └── strategy_assessment
 │   │       └── standardized_experiments
 ```
+
+[scsnl_create_npvisit_batchfiles]:https://github.com/daelsaid/scsnl_create_npvisit_batchfiles/blob/master/scsnl_pid_visits/CREATE_SCSNL_PID_FOLDER.bat  
