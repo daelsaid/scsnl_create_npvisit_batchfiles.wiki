@@ -1,6 +1,6 @@
 Welcome to the scsnl_create_npvisit_batchfiles wiki!
 
-This wiki is tailored to 2 specific audiences. If you are an Assessor, feel free to navigate directly to the [instructions for Assessors Page][usage_ras.md]
+This wiki is tailored to 2 specific audiences. If you are an Assessor, feel free to navigate directly to the [[Instructions for Assessors|usage_assessors]]
 
 **NP computer path**  
 
