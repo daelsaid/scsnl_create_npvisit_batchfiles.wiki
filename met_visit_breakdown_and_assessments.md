@@ -7,8 +7,8 @@ Click each appointment listed below to view the relevant forms and assessments t
 
 1. [[NP1 Appointment|np1]]
 2. Pre-MRI Scan
-3. [[NP2|np2]]
-4. [[Pre-Measures|prem]]  
+3. [[NP2 Appointment|np2]]
+4. [[Pre-Measures Appointment|prem]]  
 ```
 Appointments 5-9
 	Tutoring for SPT or VNT intervention Groups (4 weeks)
