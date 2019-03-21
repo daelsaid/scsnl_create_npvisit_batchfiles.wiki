@@ -1,5 +1,9 @@
 ## Usage and Instructions
 
+You should familiarize yourself with each Project specific assessment administration based on visit (see sidebar under "Project Specific Listing of administered NP assessments")
+
+---
+
 Initializing PID folder and adding scoring templates for relevant visit
 
 On the Assessment Computer Desktop:
