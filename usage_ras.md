@@ -2,7 +2,7 @@
 
 
 ### Initializing PID folder and adding scoring templates for relevant visit
-
+w
 On the Assessment Computer Desktop:
 
 ![example](tempsnip.png)  
