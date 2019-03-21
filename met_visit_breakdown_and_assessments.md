@@ -8,7 +8,7 @@ Click each appointment listed below to view the relevant forms and assessments t
 1. [[NP1 Appointment|np1]]
 2. Pre-MRI Scan
 3. [[NP2|np2]]
-4. [[Pre-Measures|prem]]
+4. [[Pre-Measures|prem]]  
 5-9. Tutoring for SPT or VNT intervention Groups (4 weeks)
 	- Controls have a 4 week break
 10. Post MRI Scan
@@ -26,7 +26,7 @@ Click each appointment listed below to view the relevant forms and assessments t
 1. NP1 Appointment
 2. Pre MRI Scan
 3. NP2
-4. Pre-Measures day 1
+4. Pre-Measures  
 5-9. Tutoring for SPT or VNT intervention Groups (4 weeks)
 	- Controls have a 4 week break
 
