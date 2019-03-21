@@ -17,6 +17,5 @@ Woodcock Johnson III Form A
 - Child Behavioral Observations
 
 
-#### [[Back to MET overview|back_met]]
-
+#### [Back to MET overview][back_met]
 [back_met]:https://github.com/daelsaid/scsnl_create_npvisit_batchfiles/wiki/met_visit_breakdown_and_assessments
