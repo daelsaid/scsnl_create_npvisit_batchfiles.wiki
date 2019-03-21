@@ -20,16 +20,15 @@ WASI-II
 - Similarities
 - Matrix Reasoning
 
-*Questionnaires and forms*
-Payment Form
-Online Payment form
-Special Skills Questionnaires
-Flexibility Scale Revised
-Early Interest in Letters and Numbers
-Behavior Rating Inventory of Executive Function (BRIEF-2)
-
-Ishihara Books of Color Vision
-Handedness Test
+*Questionnaires/tests/forms*  
+- Ishihara Books of Color Vision  
+- Handedness Test  
+- Payment Form  
+- Online Payment form  
+- Special Skills Questionnaires  
+- Flexibility Scale Revised  
+- Early Interest in Letters and Numbers  
+- Behavior Rating Inventory of Executive Function (BRIEF-2)  
 
 
 
