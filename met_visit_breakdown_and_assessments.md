@@ -5,17 +5,17 @@ Click each appointment listed below to view the relevant forms and assessments t
 
 #### Overview
 
-1. [NP1 Appointment](np1)
+1. [[NP1 Appointment|np1]]
 2. Pre-MRI Scan
-3. [NP2](np2.md)
-4. [Pre-Measures](prem.md)
+3. [[NP2|np2]]
+4. [[Pre-Measures|prem]]
 5-9. Tutoring for SPT or VNT intervention Groups (4 weeks)
 	- Controls have a 4 week break
 10. Post MRI Scan
-11. [Post-Measures day1](postm.md)
-12. [Post-Measures day2](postm.md)
-13. [6 Month Followup day1](fwup.md)
-14. [6 Month Followup day2](fwup.md)
+11. [[Post-Measures day1|postm]]
+12. [[Post-Measures day2|postm]]
+13. [[6 Month Followup day1|fwup]]
+14. [[6 Month Followup day2|fwup]]
 
 ---
 
@@ -26,9 +26,10 @@ Click each appointment listed below to view the relevant forms and assessments t
 1. NP1 Appointment
 2. Pre MRI Scan
 3. NP2
-4. Pre-Measures
+4. Pre-Measures day 1
 5-9. Tutoring for SPT or VNT intervention Groups (4 weeks)
 	- Controls have a 4 week break
+
 
 **VISIT 2**  
 
