@@ -36,3 +36,11 @@ met_asd (listed, not set up yet)
 adhd
 asd_whiz
 ```
+
+#### MET TUTORING:
+
+Make sure that the tutoring group is entered **WITHOUT** any spaces!!!!
+```
+spt
+vnt
+```
