@@ -38,10 +38,9 @@ Current Lab Standard for any participant visit with behavioral/neuropsychologica
 ---
 
 TODO:
-- [ ] Add each project's NP breakdown by visits
+- [x] Add each project's NP breakdown by visits
 - [x] screen shots of assessor computer
-- [ ] add "helpful links on wiki" under instructions for assessors
 - [x] After putting everything on assessor computer adn testing, update scripts and instructions if anything changes
-- [ ] Print out copy of wiki as protocol
+- [x] Print out copy of wiki as protocol
 
 [scsnl_create_npvisit_batchfiles]:https://github.com/daelsaid/scsnl_create_npvisit_batchfiles/blob/master/scsnl_pid_visits/CREATE_SCSNL_PID_FOLDER.bat  
