@@ -9,17 +9,18 @@ If you are an Assessor, feel free to navigate directly to the [[Instructions for
 To Note: The specific drive used to access the the scripts will vary from user to user. The path used depends on which drive was selected during initial setup
 
 	Windows operating system example:
-	- Path 1:`C:\Users\[sunet]\project_template_folders`
-	- Path 2:`Z:\Users\[sunet]\project_template_folders`
-	- Path 3:`A:\Users\[sunet]\project_template_folders`
+	- Path 1: C:\project_template_folders
+	- Path 2: Z:\project_template_folders
+	- Path 3: A:\project_template_folders
 
 All of these paths are completely correct and do not impact the usage of these scripts.
 
+---
 
 **PATH to scored PID visits**  
 
-windows cmd: `\\[IP address of neuropsych computer\Neuropsych`
-linux: `/mnt/[mounted_drive]/`  
+windows cmd: `\\[171.65.52.100]\Neuropsych`  
+linux: `/mnt/[mounted_drive]/Neuropsych`  
 
 ----
 
@@ -37,10 +38,10 @@ Current Lab Standard for any participant visit with behavioral/neuropsychologica
 
 ---
 
-TODO:
-- [x] Add each project's NP breakdown by visits
-- [x] screen shots of assessor computer
-- [x] After putting everything on assessor computer adn testing, update scripts and instructions if anything changes
-- [x] Print out copy of wiki as protocol
+TODO:  
+- [x] Add each project's NP breakdown by visits  
+- [x] screen shots of assessor computer  
+- [x] After putting everything on assessor computer adn testing, update scripts and instructions if anything changes  
+- [x] Print out copy of wiki as protocol  
 
 [scsnl_create_npvisit_batchfiles]:https://github.com/daelsaid/scsnl_create_npvisit_batchfiles/blob/master/scsnl_pid_visits/CREATE_SCSNL_PID_FOLDER.bat  

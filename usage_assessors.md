@@ -1,32 +1,93 @@
 ## Usage and Instructions
 
-You should familiarize yourself with each Project specific assessment administration based on visit (see sidebar under "Project Specific Listing of administered NP assessments")
+---
 
-When you log in to begin scoring, you will need to mount the NP drive (which should already be set up).
+#### General Information and Setup  
 
-Mounted NP drive:
-note: the letter after the path may be different for you.
+You should familiarize yourself with each project's specific assessment administration based on visit (see sidebar under "Project Specific Listing of administered NP assessments")(see sidebar under "Project Specific Listing of administered NP assessments")  
+
+![np_network](np_network.png)  
+
+When you log in to begin scoring, you will need to mount the NP drive (which should already be set up).  
+
+**Mounted NP drive:**  
+
+note: the letter after the path may be different for you.  
 ![np drive](np_path.png)
 
 The relevent scripts are in the main Neuropsych folder:
 
-![scripts](scripts.png)
+![scripts](script.png)
 
 ---
 
-Initializing PID folder and adding scoring templates for relevant visit
+#### Study name entry and format:  
+	→ Projects must be entered exactly as they are listed below  WITHOUT any spaces or capital letters!!!!  
+
+```
+asd_memory
+asd_whiz
+asd_speech
+math_fun
+adhd
+asd_whiz
+met
+met_asd
+```
+
+→ the MET project has an additional prompt that asks the user to enter the appointment's timepoint  
+
+	_Example:_  **MET participant just completed their first 6 month followup visit and needs the scoring templates specific to that appointment.**
+
+		PID entered: 9999
+		Visit number entered: 3
+		Project Entered: met
+		Timepoint entered: followup
+			→ **Since the PID folder already exists with pre and post visit folders already, a followup folder will be created based off of the visit # entered and will include 6 month followup NP templates to score**
+
+
+---
+
+### INSTRUCTIONS for initializing PID with scoring templates for relevant project's visit
 
 On the Assessment Computer:
 
-![example](tempsnip.png)  
+![example](script_icon.png)    
 
-1. Click on the the icon "00_CREATE_SCSNL_PID_FOLDER.bat" icon on desktop
-2. Enter in PID ####
-3. Enter in Visit #
-4. Enter project name exactly as listed in the template folders (see [requirements](requirements.md) for each project's format)
-5. Confirm that the information is correct and press any key
-6. Navigate to folder for specific PID entered and check for accuracy
-7. begin scoring!
+1. Navigate to the mounted Neuropsych Computer drive
+2. Double click on the the icon "0_CREATE_SCSNL_PID_FOLDER.bat" icon  
+3. Follow the prompts that appear on the screen (no spaces or capital letters)  
+		a. Enter in PID ####
+		b. Enter in Visit #
+		c. Enter study name exactly as listed in the prompt without spaces or capitals (options are below)
+
+			i. asd_memory
+			ii. asd_whiz
+			iii. asd_speech
+			iv. math_fun
+			v. met
+			vi. met_asd (listed, not set up yet)
+			vii. adhd
+			viii. asd_whiz
+
+		d. If you entered met as the study name:
+			i. Enter the relevant appointment's timepoint
+
+				i. pre (includes np1, np2, and pre-measures)
+					- If your appointment is np2 or pre-measures, make sure a pid visit folder has not already been created.
+					- If you find that the folder exists, score your appointment's templates.
+				ii. post (includes post-measures 1, post-measures 2)
+				iii. followup (includes 6 month followup 1 and 6 month followup 2)
+
+		e. Re-enter the PID and Visit Number
+		f. Confirm that the information is correct and press any key
+4. Navigate to folder for specific PID entered and check for accuracy  
+	- When a visit folder is initialized, the templates will have the PID and visit # added already at the end of the filename, don't assume it has been scored!
+
+5. Begin scoring your appointment's templates  
+
+![important_info](important_info.png)  
+
 
 **do not rename any of the templates!!!**
 

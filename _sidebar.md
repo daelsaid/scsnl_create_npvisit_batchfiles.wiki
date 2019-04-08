@@ -2,7 +2,7 @@
 
 * **[[Home|Home]]**
 * **[[Template Structure|template_structure]]**
-* **[[Requirements|requirements]]**
+* **[[Updating and adding Templates|requirements]]**
 
 ---
 
