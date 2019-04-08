@@ -50,6 +50,10 @@ met_asd
 
 ### INSTRUCTIONS for initializing PID with scoring templates for relevant project's visit
 
+**** always check that a folder doesnt already exist for your participant!
+**** hen a visit folder is made, the templates are renamed for your
+**** The PID and Visit # in the filename do NOT mean they are scored, always check  
+
 On the Assessment Computer:
 
 ![example](script_icon.png)    
@@ -80,18 +84,17 @@ On the Assessment Computer:
 		Options:
 
 		i. pre (np1, np2, pre-measures)		
-		  	- If the appointment is np2 or pre-measures, check that the folder wasn't already made
-			- If the folder exists, jsut score your appointment's templates.
+		  	- If the appointment is np2 or pre-measures check for existing folder from np1
+			- If a folder exists, score your appointment's templates.
 		ii. post (post-measures 1, post-measures 2)
-		iii. followup ( 6 month followup 1 and 6 month followup 2)
+		iii. followup (6 month followup 1 and 6 month followup 2)
 
 	e. Re-enter the PID and Visit Number
 	f. Confirm that the information is correct and press any key
 	```
 4. Navigate to folder for specific PID entered and check for accuracy
 5. Begin scoring your appointment's templates  
-	- When a visit folder is made, the templates are renamed for your
-	- The PID and Visit # in the filename do NOT mean they are scored, always check  
+
 
 ---
 
