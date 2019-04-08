@@ -86,43 +86,64 @@ On the Assessment Computer:
 
 5. Begin scoring your appointment's templates  
 
-![important_info](important_info.png)  
+##### **Important information and safety checks (examples are listed below)**
 
+##### Study specific information:
+1. VISIT # determines folder creation only
+2. For all studies **except MET and ASD_MET**, the visit number entered will be used to create the PID/visit folder, and the templates are all copied into that respective visit
+3. For **MET and ASD_MET, the appointment time point determines the content that is copied from the template folders**  
+	- pre,post,followup are the options to select from   
+	- tutoring folder is generated using a separate script  
 
-**do not rename any of the templates!!!**
+##### Fail safes to prevent user-error:
+1. If the visit number entered matches an existing folder with the same visit number, you will be informed to check the folder and make sure that the visit # is accurate
+2. If  the initial PID # and confirmation PID numbers differ you will be informed of the discrepancy and asked to restart the program and re-enter the participants information
+3. If  the initial visit and confirmation visit numbers differ you will be informed of the discrepancy and asked to restart the program and re-enter the participants information
+4. If the visit number entered matches an existing folder with the same visit number, you will be informed to check the folder and make sure that the visit # is accurate
+5. If the project name is entered incorrectly and does not match the options listed, the program will exit and the window will close
+
+---
+
 
 ##### Example usage of [Create SCSNL PID Visits][scsnl_create_npvisit_batchfiles] script:
 
-![Main_script](image.png)  
 
----
+*Example 1: Perfect Case Scenario -- All information is entered in incorrectly*
 
-### Adding a MET participant's tutoring templates under [pid]/visit1
+![ex1_img1](ex1_img1.png)  
 
-On the Assessment Computer:   
-
-![tutoring_script](tempsni1p.png)
-
-1. Click on the the icon "0_ADD_MET_TUTORING_SCORING_TEMPLATES.bat" icon on desktop
-2. Enter in PID ####
-3. Enter the tutoring group exactly as listed on the screen (spt or vnt)
-4. Confirm that the information is correct and press any key
-5. Navigate to the folder for specific PID entered and check for accuracy!
-
-##### Example usage of [Adding MET Tutoring Folder][met_tutoring] script
-
-
-![Tutoring](tutoring1.png)
+![ex1_img2](ex1_img2.png)  
 
 
 ---
 
+*Example 2: Discrepancy between user-entered initial and confirmation PID and/or visit #*  
 
-##### If at any point you have entered incorrect information, just EXIT and close the window, the script must run to completion and end on its own for it to carry out subject folder creation/actions.
+- PID DISCREPANCY  
+![wrongpid](wrongpid.PNG)    
 
-##### If you enter in the wrong information, you will get a notification in the window:
+- VISIT DISCREPANCY
+![wrongvisit](wrongvisit.PNG)  
 
-![already_exists](already_exists.png)
+---
+
+*Example 3: The folder already exists*
+
+**This specific error can arise due to a number of scenarios:**  
+1. Accidentally entered the wrong project name  
+2. Visit Number was accidentally entered incorrectly for the particular study  
+3. PID was enrolled in another study at the lab and the visit number entered already exists/has NP data  
+4. PID was already initialized  
+
+![already_exists](alreadyhasfolder.PNG)  
+
+---
+
+
+---
+
+
+
 
 [scsnl_create_npvisit_batchfiles]:https://github.com/daelsaid/scsnl_create_npvisit_batchfiles/blob/master/scsnl_pid_visits/CREATE_SCSNL_PID_FOLDER.bat  
 [met_tutoring]:https://github.com/daelsaid/scsnl_create_npvisit_batchfiles/blob/master/scsnl_pid_visits/ADD_MET_TUTORING_SCORING_TEMPLATES.bat  

@@ -9,9 +9,9 @@
 
 #### File Naming:
 
-	- Projects can continue to use project specific naming conventions  
-	- File extension can be of any type (.docx,.rtf, .csv,.xlsx)
-	- [ \_template ] MUST be at the end of the filename
+	- Projects can continue to use project specific naming conventions    
+	- File extension can be of any type (.docx,.rtf, .csv,.xlsx)  
+	- [ \_template ] MUST be at the end of the filename  
 		`example: MET_ATM_template.xlsx`
 ---
 
@@ -22,8 +22,9 @@
 3. Make sure that the new template has \_template at the end of the filename.
 
 
-#### !! Do not change the structure or project specific folders, it will cause the program to fail  
+##### !! Do not change the structure or project specific folders, it will cause the program to fail  
 
 
-![folders](folders.png)
-![example_met](ex_met.png)
+![folders](folders.png)   
+
+![example_met](ex_met.png)  
