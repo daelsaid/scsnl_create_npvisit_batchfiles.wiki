@@ -17,9 +17,9 @@
 
 #### Updating Templates:  
 
-1. Each project will have a [project_name]\_np_template_folder within the project's main folder.  
+1. Each project will have a *[project_name]\_np_template_folder* within the project's main folder.  
 2. Each projects np folder follows the rest of the lab conventions (see the Template Structure page), and the scoring templates are located within each visit folder.  
-3. Make sure that the new template has \_template at the end of the filename.
+3. Make sure that the new template has **\_template** at the end of the filename.
 
 
 ##### !! Do not change the structure or project specific folders, it will cause the program to fail  

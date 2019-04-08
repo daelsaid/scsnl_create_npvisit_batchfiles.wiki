@@ -4,7 +4,7 @@
 
 #### General Information and Setup  
 
-You should familiarize yourself with each project's specific assessment administration based on visit (see sidebar under "Project Specific Listing of administered NP assessments")(see sidebar under "Project Specific Listing of administered NP assessments")  
+You should familiarize yourself with each project's specific assessment administration based on visit (see sidebar under "Project Specific Listing of administered NP assessments")   
 
 ![np_network](np_network.png)  
 
@@ -83,8 +83,9 @@ On the Assessment Computer:
 		f. Confirm that the information is correct and press any key
 4. Navigate to folder for specific PID entered and check for accuracy  
 	- When a visit folder is initialized, the templates will have the PID and visit # added already at the end of the filename, don't assume it has been scored!
-
 5. Begin scoring your appointment's templates  
+
+---
 
 ##### **Important information and safety checks (examples are listed below)**
 
