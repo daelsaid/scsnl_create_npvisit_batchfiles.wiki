@@ -77,13 +77,13 @@ On the Assessment Computer:
 	d. If you entered met as the study name:
 		i. Enter the appointment's timepoint
 
-			Options:
+		Options:
 
-			i. pre (np1, np2, pre-measures)
-				- If the appointment is np2 or pre-measures, check that the folder wasn't already made
-				- If the folder exists, jsut score your appointment's templates.
-			ii. post (post-measures 1, post-measures 2)
-			iii. followup ( 6 month followup 1 and 6 month followup 2)
+		i. pre (np1, np2, pre-measures)		
+		- If the appointment is np2 or pre-measures, check that the folder wasn't already made
+		- If the folder exists, jsut score your appointment's templates.
+		ii. post (post-measures 1, post-measures 2)
+		iii. followup ( 6 month followup 1 and 6 month followup 2)
 
 	e. Re-enter the PID and Visit Number
 	f. Confirm that the information is correct and press any key
