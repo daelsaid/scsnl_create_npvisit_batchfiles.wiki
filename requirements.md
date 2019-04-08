@@ -11,7 +11,7 @@
 
 	- Projects can continue to use project specific naming conventions    
 	- File extension can be of any type (.docx,.rtf, .csv,.xlsx)  
-	- [\_template] MUST be at the end of the filename  
+	- [_template] MUST be at the end of the filename  
 		`example: MET_ATM_template.xlsx`
 ---
 
