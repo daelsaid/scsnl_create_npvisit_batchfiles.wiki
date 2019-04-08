@@ -56,55 +56,64 @@ On the Assessment Computer:
 
 1. Navigate to the mounted Neuropsych Computer drive
 2. Double click on the the icon "0_CREATE_SCSNL_PID_FOLDER.bat" icon  
-3. Follow the prompts that appear on the screen (no spaces or capital letters)  
-		a. Enter in PID ####
-		b. Enter in Visit #
-		c. Enter study name exactly as listed in the prompt without spaces or capitals (options are below)
+3. Follow the prompts that appear on the screen (no spaces or capital letters)   
 
-			i. asd_memory
-			ii. asd_whiz
-			iii. asd_speech
-			iv. math_fun
-			v. met
-			vi. met_asd (listed, not set up yet)
-			vii. adhd
-			viii. asd_whiz
+	```
+	a. Enter in PID ####
+	b. Enter in Visit #
+	c. Enter study name exactly as listed in the prompt (no spaces or capitals)
 
-		d. If you entered met as the study name:
-			i. Enter the relevant appointment's timepoint
+		Options:  
 
-				i. pre (includes np1, np2, and pre-measures)
-					- If your appointment is np2 or pre-measures, make sure a pid visit folder has not already been created.
-					- If you find that the folder exists, score your appointment's templates.
-				ii. post (includes post-measures 1, post-measures 2)
-				iii. followup (includes 6 month followup 1 and 6 month followup 2)
+		i. asd_memory
+		ii. asd_whiz
+		iii. asd_speech
+		iv. math_fun
+		v. met
+		vi. met_asd (listed, not set up yet)
+		vii. adhd
+		viii. asd_whiz
 
-		e. Re-enter the PID and Visit Number
-		f. Confirm that the information is correct and press any key
-4. Navigate to folder for specific PID entered and check for accuracy  
-	- When a visit folder is initialized, the templates will have the PID and visit # added already at the end of the filename, don't assume it has been scored!
+	d. If you entered met as the study name:
+		i. Enter the appointment's timepoint
+
+			Options:
+
+			i. pre (np1, np2, pre-measures)
+				- If the appointment is np2 or pre-measures, check that the folder wasn't already made
+				- If the folder exists, jsut score your appointment's templates.
+			ii. post (post-measures 1, post-measures 2)
+			iii. followup ( 6 month followup 1 and 6 month followup 2)
+
+	e. Re-enter the PID and Visit Number
+	f. Confirm that the information is correct and press any key
+	```
+4. Navigate to folder for specific PID entered and check for accuracy
 5. Begin scoring your appointment's templates  
-
+```
+- When a visit folder is made, the templates are renamed for your
+- The PID and Visit # in the filename do NOT mean they are scored, always check
+```
 ---
 
 ##### **Important information and safety checks (examples are listed below)**
 
-##### Study specific information:
+##### *Study specific information:*  
+
 1. VISIT # determines folder creation only
 2. For all studies **except MET and ASD_MET**, the visit number entered will be used to create the PID/visit folder, and the templates are all copied into that respective visit
 3. For **MET and ASD_MET, the appointment time point determines the content that is copied from the template folders**  
 	- pre,post,followup are the options to select from   
 	- tutoring folder is generated using a separate script  
 
-##### Fail safes to prevent user-error:
-1. If the visit number entered matches an existing folder with the same visit number, you will be informed to check the folder and make sure that the visit # is accurate
-2. If  the initial PID # and confirmation PID numbers differ you will be informed of the discrepancy and asked to restart the program and re-enter the participants information
-3. If  the initial visit and confirmation visit numbers differ you will be informed of the discrepancy and asked to restart the program and re-enter the participants information
-4. If the visit number entered matches an existing folder with the same visit number, you will be informed to check the folder and make sure that the visit # is accurate
-5. If the project name is entered incorrectly and does not match the options listed, the program will exit and the window will close
+##### *Fail safes to prevent user-error:*
+1. If the visit number entered matches an existing folder with the same visit number, you will be informed to check the folder and make sure that the visit # is accurate  
+2. If  the initial PID # and confirmation PID numbers differ you will be informed of the discrepancy and asked to restart the program and re-enter the participants information  
+3. If  the initial visit and confirmation visit numbers differ you will be informed of the discrepancy and asked to restart the program and re-enter the participants information  
+4. If the visit number entered matches an existing folder with the same visit number, you will be informed to check the folder and make sure that the visit # is accurate  
+5. If the project name is entered incorrectly and does not match the options listed, the program will exit and the window will close  
 
 ---
-
 
 ##### Example usage of [Create SCSNL PID Visits][scsnl_create_npvisit_batchfiles] script:
 
