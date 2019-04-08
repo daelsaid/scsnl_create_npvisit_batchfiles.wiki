@@ -112,7 +112,7 @@ On the Assessment Computer:
 
 ![ex1_img1](ex1_img1.png)  
 
-![ex1_img2](ex1_img2.png)  
+![ex1_img2](ex1_img2.PNG)  
 
 
 ---
