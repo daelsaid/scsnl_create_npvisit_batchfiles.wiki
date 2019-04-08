@@ -44,7 +44,7 @@ met_asd
 	Project Entered: met
 	Timepoint entered: followup
 
-**→ Since the PID folder already exists with pre and post visit folders already, a followup folder will be created based off of the visit # entered and will include 6 month followup NP templates to score.**
+*→ Since the PID folder already exists with pre and post visit folders already, a followup folder will be created based off of the visit # entered and will include 6 month followup NP templates to score.*
 
 
 ---
