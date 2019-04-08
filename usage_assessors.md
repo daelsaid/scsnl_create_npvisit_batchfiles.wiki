@@ -37,17 +37,17 @@ met_asd
 
 → the MET project has an additional prompt that asks the user to enter the appointment's timepoint  
 
-	*Example:* **MET participant just completed their first 6 month followup visit
-            and needs the scoring templates specific to that appointment.**
+	*Example:* MET participant just completed their first 6 month followup visit
+              and needs the scoring templates specific to that appointment.
 
 		PID entered: 9999
 		Visit number entered: 3
 		Project Entered: met
 		Timepoint entered: followup
 
-		→ **Since the PID folder already exists with pre and post visit folders
-		 already, a followup folder will be created based off of the visit #
-		entered and will include 6 month followup NP templates to score**
+		→ Since the PID folder already exists with pre and post visit folders
+		already, a followup folder will be created based off of the visit #
+		entered and will include 6 month followup NP templates to score
 
 
 ---
