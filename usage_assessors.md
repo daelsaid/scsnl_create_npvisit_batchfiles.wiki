@@ -80,8 +80,8 @@ On the Assessment Computer:
 		Options:
 
 		i. pre (np1, np2, pre-measures)		
-		- If the appointment is np2 or pre-measures, check that the folder wasn't already made
-		- If the folder exists, jsut score your appointment's templates.
+		  	- If the appointment is np2 or pre-measures, check that the folder wasn't already made
+			- If the folder exists, jsut score your appointment's templates.
 		ii. post (post-measures 1, post-measures 2)
 		iii. followup ( 6 month followup 1 and 6 month followup 2)
 
@@ -90,10 +90,9 @@ On the Assessment Computer:
 	```
 4. Navigate to folder for specific PID entered and check for accuracy
 5. Begin scoring your appointment's templates  
-```
-- When a visit folder is made, the templates are renamed for your
-- The PID and Visit # in the filename do NOT mean they are scored, always check
-```
+	- When a visit folder is made, the templates are renamed for your
+	- The PID and Visit # in the filename do NOT mean they are scored, always check  
+
 ---
 
 ##### **Important information and safety checks (examples are listed below)**
