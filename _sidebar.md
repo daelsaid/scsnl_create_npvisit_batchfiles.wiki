@@ -8,8 +8,9 @@
 
 ## **Usage**
 
-* **[[Instructions for Assessors|usage_assessors]]**
-* **[[Instructions for RAs|usage_ras]]**
+* **[[Creating PID NP Visit Folders - Instructions for Assessors|usage_assessors]]**
+* **[[Creating PID NP Visit Folders - Instructions for RAs|usage_ras]]**
+* **[[Adding MET tutoring folder to PID Visit - Instructions|add_met_tutoring]]**
 
 ---
 
