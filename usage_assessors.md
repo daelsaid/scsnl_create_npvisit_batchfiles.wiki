@@ -5,14 +5,17 @@
 ##### General Information and Setup  
 You should familiarize yourself with each project's specific assessment administration based on visit (see sidebar under "Project Specific Listing of administered NP assessments")   
 ![np_network](np_network.png)  
-
 When you log in to begin scoring, you will need to mount the NP drive (which should already be set up).  
 
-**Mounted NP drive:**  
-note: the letter after the path may be different for you.  
-![np drive](np_path.png)
+*username: assessor*  
+*password: ask an RA or check the drawer*
 
-The relevent scripts are in the main Neuropsych folder:
+**Mounted NP drive:**  
+
+note: the letter after the path may be different for you.  
+![np drive](np_path.png)  
+
+The relevant scripts are in the main Neuropsych folder:
 ![scripts](script.png)
 
 ---
@@ -20,17 +23,21 @@ The relevent scripts are in the main Neuropsych folder:
 #### Study name entry and format:  
 → Projects must be entered exactly as they are listed below  WITHOUT any spaces or capital letters!!!!  
 ```
-asd_memory
+asd_memory  
 asd_whiz
-asd_speech
-math_fun
-adhd
-asd_whiz
-met
+asd_speech  
+math_fun  
+adhd  
+asd_whiz  
+met  
 met_asd
 ```
 **→ The MET project has an additional prompt that asks the user to enter the appointment's time point**  
-
+```
+pre
+post
+followup
+```
 *Example:* MET participant just completed their first 6 month followup visit and needs the scoring templates specific to that appointment.
 
 	PID entered: 9999
@@ -38,19 +45,20 @@ met_asd
 	Project Entered: met
 	Timepoint entered: followup
 
-*→ Since the PID folder already exists with pre and post visit folders already, a followup folder will be created based off of the visit # entered and will include 6 month followup NP templates to score.*
+*→ Since the PID folder exists with pre and post visit folders already, a followup folder will be created based off of the visit # entered and will include the 6 month followup NP templates to score.*
 
 ---
 
-### INSTRUCTIONS for initializing PID with scoring templates for relevant project's visit
-**** Always check that a folder doesn't already exist for your participant!
-**** When a visit folder is made, the templates are renamed for you!
-**** The PID and Visit # in the filename do NOT mean they are scored, always check  
+### Instructions for initializing PID with scoring templates for a project's visit  
 
-##### On the Assessment Computer:
+* Always check that a folder doesn't already exist for your participant!
+* When a visit folder is made, the templates are renamed for you!parag
+* The PID and Visit # in the filename do NOT mean they are scored, always check    
+
+#### On the Assessment Computer:
 ![example](script_icon.png)    
 1. Navigate to the mounted Neuropsych Computer drive
-2. Double click on the the icon "0_CREATE_SCSNL_PID_FOLDER.bat" icon  
+2. Double click on the the icon  "0_CREATE_SCSNL_PID_FOLDER.bat" icon   
 3. Follow the prompts that appear on the screen (no spaces or capital letters)   
 
 	```
@@ -85,6 +93,8 @@ met_asd
 	f. Confirm that the information is correct and press any key
 	```
 4. Navigate to folder for specific PID entered and check for accuracy
+	- *Tip*: Click on the "Date Modified Column header for the folder to appear at the top of the file explorer
+![sortby](shortcut_modified_sort.png)
 5. Begin scoring your appointment's templates  
 
 ---
@@ -92,9 +102,7 @@ met_asd
 ##### **Important information and safety checks (examples are listed below)**
 
 ##### *Study specific information:*  
-1. VISIT # determines folder creation only
-2. For all studies **except MET and ASD_MET**, the visit number entered will be used to create the PID/visit folder, and the templates are all copied into that respective visit
-3. For **MET and ASD_MET, the appointment time point determines the content that is copied from the template folders**  
+1. For **MET and ASD_MET, the appointment time point determines the content that is copied from the template folders**  
 	- pre,post,followup are the options to select from   
 	- tutoring folder is generated using a separate script  
 

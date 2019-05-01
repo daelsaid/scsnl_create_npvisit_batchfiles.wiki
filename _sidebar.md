@@ -31,8 +31,9 @@
 
 **Available Scripts**  
 * **[Creating PID visits][scsnl_create_npvisit_batchfiles]**  
-* **[Adding MET Tutoring visits (draft mode)][met_tutoring]**  
+* **[Adding MET Tutoring visits][met_tutoring]**  
 
 
 [scsnl_create_npvisit_batchfiles]:https://github.com/daelsaid/scsnl_create_npvisit_batchfiles/blob/master/scsnl_pid_visits/CREATE_SCSNL_PID_FOLDER.bat  
-[met_tutoring]:https://github.com/daelsaid/scsnl_create_npvisit_batchfiles/blob/master/scsnl_pid_visits/ADD_MET_TUTORING_SCORING_TEMPLATES.bat  
+[met_tutoring]:https://github.com/daelsaid/scsnl_create_npvisit_batchfiles/blob/master/scsnl_pid_visits/00_ADD_MET_TUTORING_FOLDER.bat
+---
